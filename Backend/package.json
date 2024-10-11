@@ -4,7 +4,7 @@
   "description": "Database for dEd",
   "main": "index.js",
   "scripts": {
-    "start": "node index.js"
+    "start": "node init && node index.js"
   },
   "author": "",
   "license": "ISC",
